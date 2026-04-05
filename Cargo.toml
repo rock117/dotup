@@ -1,0 +1,15 @@
+[package]
+name = "dotup"
+version = "0.1.0"
+edition = "2024"
+description = "A dotfile/config synchronization tool"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+anyhow = "1"
+dirs = "6"
+console = "0.15"
+indicatif = "0.17"
+glob = "0.3"
